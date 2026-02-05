@@ -1,0 +1,836 @@
+{
+  "info": {
+    "_postman_id": "8e298b5a-bce1-479a-94c6-d92c6fb08bf9",
+    "name": "College Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51606471",
+    "_collection_link": "https://go.postman.co/collection/51606471-8e298b5a-bce1-479a-94c6-d92c6fb08bf9?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "students",
+      "item": [
+        {
+          "name": "get all students",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_OQ.NDZBNklVc2JUbXZ4SGxIc09aZFp1QlY0WDlmM2hoTTctbmZtTm5kajIxNzM0MzY2NjM",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3333/students",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "students"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get student by id",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_OA.VklaWjhMTGdCVlBtZDhrVFhGZDBBVHUyR05BQkpYNkRxRkFwQlh1bjQ2MTY3Nzg1Mw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3333/students/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "students",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "filter by year and department",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_OQ.NDZBNklVc2JUbXZ4SGxIc09aZFp1QlY0WDlmM2hoTTctbmZtTm5kajIxNzM0MzY2NjM",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3333/students?dept=CSE&year=2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "students"
+              ],
+              "query": [
+                {
+                  "key": "dept",
+                  "value": "CSE"
+                },
+                {
+                  "key": "year",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "filter students by department",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_OQ.NDZBNklVc2JUbXZ4SGxIc09aZFp1QlY0WDlmM2hoTTctbmZtTm5kajIxNzM0MzY2NjM",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3333/students?dept=CSE",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "students"
+              ],
+              "query": [
+                {
+                  "key": "dept",
+                  "value": "CSE"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "filter students by year",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_OQ.NDZBNklVc2JUbXZ4SGxIc09aZFp1QlY0WDlmM2hoTTctbmZtTm5kajIxNzM0MzY2NjM",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3333/students?year=2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "students"
+              ],
+              "query": [
+                {
+                  "key": "year",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "checking deleted student details",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        },
+        {
+          "name": "add student details",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_OA.VklaWjhMTGdCVlBtZDhrVFhGZDBBVHUyR05BQkpYNkRxRkFwQlh1bjQ2MTY3Nzg1Mw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"sectionId\": 2,\r\n  \"name\": \"Sharath Chandra\",\r\n  \"rollNumber\": \"CSE2023999\",\r\n  \"email\": \"sharath@sicet.edu\",\r\n  \"age\": 20\r\n}\r\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3333/students/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "students",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete student details",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_OA.VklaWjhMTGdCVlBtZDhrVFhGZDBBVHUyR05BQkpYNkRxRkFwQlh1bjQ2MTY3Nzg1Mw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Rahul Sharma\",\r\n  \"age\": 21\r\n}\r\n"
+            },
+            "url": {
+              "raw": "http://localhost:3333/students/4",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "students",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update student details",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_OA.VklaWjhMTGdCVlBtZDhrVFhGZDBBVHUyR05BQkpYNkRxRkFwQlh1bjQ2MTY3Nzg1Mw",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Rahul Sharma\",\r\n  \"age\": 21\r\n}\r\n"
+            },
+            "url": {
+              "raw": "http://localhost:3333/students/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "students",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Marks",
+      "item": [
+        {
+          "name": "add amarks",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"studentId\": 5,\r\n  \"subjectId\": 1,\r\n  \"marks\": 95,\r\n  \"totalMarks\": 100\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3333/marks/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "marks",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "add marks - invalid range",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"studentId\": 5,\r\n  \"subjectId\": 1,\r\n  \"marks\": 201,\r\n  \"totalMarks\": 100\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3333/marks/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "marks",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "add marks - student not found",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"studentId\": 4,\r\n  \"subjectId\": 2,\r\n  \"marks\": 75,\r\n  \"totalMarks\": 100\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3333/marks/",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "marks",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get marks by id",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"studentId\": 5,\r\n  \"subjectId\": 1,\r\n  \"marks\": 201,\r\n  \"totalMarks\": 100\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3333/marks/3",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "marks",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "get marks - not exists",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"studentId\": 5,\r\n  \"subjectId\": 1,\r\n  \"marks\": 201,\r\n  \"totalMarks\": 100\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3333/marks/88",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "marks",
+                "88"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete marks",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"marks\" : 45,\r\n    \"totalMarks\" : 100\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3333/marks/4",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "marks",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete marks - not found",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"marks\" : 45,\r\n    \"totalMarks\" : 100\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3333/marks/112",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "marks",
+                "112"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update marks",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"marks\" : 45,\r\n    \"totalMarks\" : 100\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3333/marks/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "marks",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update marks - invalid range",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"marks\": 129\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3333/marks/2",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "marks",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Analytics",
+      "item": [
+        {
+          "name": "year strength",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3333/analytics/year/3/count",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "analytics",
+                "year",
+                "3",
+                "count"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "section count",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3333/analytics/section/1/count",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "analytics",
+                "section",
+                "1",
+                "count"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "student performance",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3333/analytics/student/1/performance",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "analytics",
+                "student",
+                "1",
+                "performance"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "department count",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTA.Qmt4WkNpUzFEVzd6eTRJb0YwU0xpdWhBYmY3bzhhdkwwN0ZxRzNKUzgxODU2Nzk2NA",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3333/analytics/department/1/count",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "analytics",
+                "department",
+                "1",
+                "count"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"admin@sicet.edu\",\r\n    \"password\": \"admin123\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3333/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "logout",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_MTI.Qm10QjJVclg0ZXFuN1Y4OHdSRm11dnVqaGlEU0t6cUg4U1BVbDNhdDMyMzcyMjg3Nzk",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3333/logout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3333",
+              "path": [
+                "logout"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
