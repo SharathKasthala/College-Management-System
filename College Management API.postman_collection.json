@@ -179,13 +179,18 @@
           "response": []
         },
         {
-          "name": "checking deleted student details",
+          "name": "delete student details",
           "request": {
-            "method": "GET",
-            "header": []
-          },
-          "response": []
-        },
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "oat_OA.VklaWjhMTGdCVlBtZDhrVFhGZDBBVHUyR05BQkpYNkRxRkFwQlh1bjQ2MTY3Nzg1Mw",
+                  "type": "string"
+                }
+              ]
+            },
         {
           "name": "add student details",
           "request": {
